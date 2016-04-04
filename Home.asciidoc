@@ -1,0 +1,11 @@
+Welcome to the uTox wiki!
+
+Q&A
+
+- Design
+
+- Encryption
++ What encryption is used?
++ Do you have OTR, PGP inbuild message encryption?
++ How can I trust the encryption never break?
++ Where is private key located? Is it encrypted?
